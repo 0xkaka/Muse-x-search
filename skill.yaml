@@ -1,0 +1,5 @@
+name: "grok_x_search"
+title: "X 实时搜索（基于 Grok Build）"
+description: "通过本地 Grok Build CLI 内置的只读 x_search 工具搜索 X（原 Twitter）公开帖子、热议话题、评论与引用，适用于中文及多语言舆情调研。"
+category: "Work and knowledge"
+include_in_prompt: false
